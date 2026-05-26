@@ -1,1 +1,0 @@
-# widistore.github.io
